@@ -181,10 +181,7 @@
     <li><strong>Not another harness, plugin or spec framework.</strong> Rules, skills, memory, a spec framework: all of it lives inside the agent's environment, and the agent is still the one saying it is done. Keep it and use both together: it makes the agent write better, punchtape makes it finish.</li>
     <li><strong>Not one more thing for the agent to hold in mind.</strong> Context is the first thing to rot. Here the task's state is not in the agent at all. It sits on disk, and every run hands the agent one line, the next step.</li>
     <li><strong>Not an agent.</strong> It writes no code and splits no work between agents.</li>
-    <li><strong>Not a reader of meaning.</strong> It compares bytes. Anything more would take telepathy. Your words have a surface meaning, and you carry another one in your head. Only you can check the code against that, so the last look is yours.</li>
-    <li><strong>Not a lock on the agent.</strong> The agent can refuse to play, and the record sits in a folder it can write to.</li>
   </ul>
-  <p>Honest limits, below, takes up the last three.</p>
 </section>
 
 <section id="try">
@@ -274,7 +271,7 @@
 <section>
   <h2>Honest limits</h2>
   <ul>
-    <li>The machine compares real output byte by byte - it never reads meaning. A recorded finish proves the checks passed exactly as written. The last look stays yours.</li>
+    <li>The machine compares real output byte by byte - it never reads meaning. A recorded finish proves the checks passed exactly as written. It does not prove the code does what you meant: anything more would take telepathy. Your words have a surface meaning, and you carry another one in your head. Only you can check the code against that, so the last look stays yours.</li>
     <li>It cannot know a word that was never written down - your words enter the machine from a file, not from your chat.</li>
     <li>The zone is within your agent's reach. The machine checks that the journal agrees with itself, not who wrote it. If you did not watch a verdict being earned, re-prove it with <code>punchtape --verify</code>, where the agent cannot write: in CI or on another machine, every row runs again.</li>
     <li>Nothing is silently dropped: every line of your task must be resolved, every file claimed by a check or crossed out openly with a reason. Otherwise - no finish.</li>
